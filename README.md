@@ -41,6 +41,26 @@ Captured on a Vu+ Solo2 with OpenATV 8.0.1, over live TV.
 | **Quick menu** | **Plugin browser** |
 | ![Quick menu](docs/screenshots/quick-menu.jpg) | ![Plugin browser](docs/screenshots/plugin-browser.jpg) |
 
+### New in 1.8.2
+
+| Main menu (Flare) | Channel list (Flare Mini TV) |
+|---|---|
+| ![Flare main menu](docs/screenshots/flare-menu.jpg) | ![Flare channel list](docs/screenshots/flare-channel-list.jpg) |
+| **Infobar (Flare)** | **Plugin logos** |
+| ![Flare infobar](docs/screenshots/flare-infobar.jpg) | ![Plugin logos](docs/screenshots/plugin-logos.jpg) |
+
+Preview pictures with example programmes.
+
+- **Flare style pack:** dark smoked glass and warm light for the menus, settings, channel list, guide, timers, plugin
+  pages, messages, infobar and volume. Two channel lists: Mini TV, or Live TV behind the list. Install it from
+  Menu > Obsidian Apps > Styles.
+- **Plugin logos (new free app):** 124 HQ logos for the plugin page and the main menu of the Flare style. Install it from
+  Menu > Obsidian Apps. [Guide](https://dali44g.github.io/Obsidian-FHD/#app-logos).
+- **Slate:** a fifth colour, Crystal Black, and a quality badge that shows SD, HD, FHD or 4K.
+- **Posters 1.2.0:** the poster of the next programme is fetched in advance; in the Flare infobar it takes the place of
+  the channel logo.
+- Lite size for the Halo and Glass infobars, and a TV picture with a progress bar on the software update page.
+
 ### New in 1.8.1
 
 ![Slate style](docs/screenshots/slate-banner.jpg)
@@ -160,8 +180,10 @@ Run the same command again to update. Then select **Obsidian-FHD** in the skin s
 Download `release/enigma2-plugin-skins-obsidian-fhd_all.ipk` from this repository, copy it to
 `/tmp` on the receiver and run `opkg install /tmp/enigma2-plugin-skins-obsidian-fhd_all.ipk`.
 The style packs (`enigma2-plugin-skins-obsidian-fhd-edge_all.ipk`, `-nova_all.ipk`, `-k7_all.ipk`,
-`-synthwave_all.ipk`, `-matchday_all.ipk`) and the add-ons (`enigma2-plugin-extensions-obsidian-mawaqit_all.ipk`,
-`-posters_all.ipk`, `-cast_all.ipk`) are optional and installed the same way, after the skin.
+`-synthwave_all.ipk`, `-matchday_all.ipk`, `-slate_all.ipk`, `-flare_all.ipk`), the logos for the Flare style
+(`-pluginlogos_all.ipk`) and the add-ons (`enigma2-plugin-extensions-obsidian-mawaqit_all.ipk`, `-posters_all.ipk`,
+`-cast_all.ipk`, `-dock_all.ipk`, `-stream_all.ipk`, `-subtitles_all.ipk`) are optional and installed the same way,
+after the skin.
 
 If something goes wrong, OpenPLi falls back to its default skin automatically.
 

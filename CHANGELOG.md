@@ -2,6 +2,50 @@
 
 All notable changes to Obsidian FHD. To update, run the install command from the README again.
 
+## 1.8.2
+
+**New**
+- Flare style pack: dark smoked glass and warm light, for the menus, channel list, infobar, second infobar and volume
+  - main menu with big picture cards; the chosen card lifts out with a light along its edge
+  - submenus and channel list with see-through rows and a calm selector
+  - with Obsidian Posters: the film picture of the selected programme fills the channel list page in place of the mini TV or lies behind it (Backdrops: Off, Full page or Behind the mini TV; off by default; Obsidian Apps > Styles > Flare)
+  - infobar with a details row: signal, satellite, tuner and frequency, video, sound and access; on IPTV the download speed and the state of the connection
+  - two channel lists: "Flare Mini TV", and "Flare Live TV" where the channel you watch fills the screen behind the list and the guide card (Obsidian Apps > Styles > Customise > Channel list, or on the Flare page)
+  - with Obsidian Posters (display: In the infobar): the poster of the current programme stands in place of the channel logo, with its TMDB rating, year and kind on the channel line; nothing else moves, and without a poster the logo stays
+  - settings pages with the help text and the choices of the selected setting at the right
+  - Questions and messages on dark glass, with the seconds left in the ring; short messages that close by themselves are a small card at the top right
+  - Guide of one channel on the same page as the channel list, with start time, length, a red dot for timers and the details at the right (with Obsidian Posters: the film picture of the selected programme)
+  - Guide of all channels (OpenATV) on a time line in the same look: a glass plate for every programme, the chosen one on a card with its details above, a light at the present time. Other images keep their own drawing of the rows, or the Classic guide
+  - Details of a programme (Info key): the whole description on a glass card, with progress, channel, day, length and kind in a card at the right
+  - Timers on the same page as the channel list: logo, day and time, a red sign for recordings, yellow for a change of channel, grey when switched off; length with the time before and after, and the state, in the card at the right. The page of one timer looks like the settings pages, and the small window over the guide (delete, edit, disable) is a glass card (OpenATV)
+  - Audio tracks and subtitles on a glass card over the picture, as high as its content: the options with their colour keys, then the tracks with language, format and which one is in use
+  - Plugins (OpenATV, PurE2) as 24 glass tiles per page, or as a list when that is chosen in the settings of the image, with the name and description of the selected one
+  - Remove, install and update plugins: groups with their number of packages, version and a coloured dot for installed, update available and marked, description and state at the right; the "please wait" window and the output of commands in the same look
+- Plugin logos: a new app in Obsidian Apps with 124 HQ logos for the plugin page of the Flare style (0.6 MB, no restart). A plugin without a logo keeps its icon and name. A plugin that adds itself to the main menu shows its logo there too, on its own card
+- Slate style pack: Crystal Black, a fifth colour: solid black infobar and cards with silver edges, for all the Slate screens (Obsidian Apps > Styles > Slate); Dock 1.1.1 has it too (suggested by Enigma Architect)
+- Software update page (OpenATV, PurE2): the channel you are watching stays visible in a TV picture with its programme, and a progress bar shows how far the update is (suggested by Bella Italia)
+- Infobar size: Full or Lite, for the Halo and Glass infobars (Obsidian Apps > Styles > Customise). Lite is a slim infobar with picon, channel number, current and next programme, times, SNR, IP address and the clock (suggested by K00 and GamingPulse)
+- Posters 1.2.0: after 20 seconds on a channel the poster of its next programme is fetched too, so it is ready when that starts; the poster also changes on IPTV channels that do not announce a new programme (Flare infobar)
+- Posters 1.2.0, experimental: a picture of the current programme in place of the picon in the Slate infobar; the picon stays when there is none. Off by default: Obsidian Posters settings > Backdrop in infobar, shown with the Slate infobar (suggested by mohamedothman)
+
+**Fixed**
+- Obsidian Apps > Styles: opens faster, and moving to another row is about three times faster, also with many style packs; the "IN USE" ribbon is no longer cut
+- Slate infobar: the quality badge at the right shows SD, HD, FHD or 4K by the real picture; before, it said HD for 1080 and stayed grey for SD and 4K (suggested by satdz1259)
+- SNR on terrestrial (DVB-T) tuners which report it in dB, like the Sony PlayTV: "18.9 dB" instead of "0%" (Cinema, Slate, Matchday and the channel lists); satellite and cable are unchanged
+- Cinema infobar: the audio badge is wider, "AC3+" with several tracks is no longer cut
+- IPTV connection state (Slate infobars): a good stream is no longer called "Starving" in its first seconds, or when it is not HLS
+- Halo, Glass and Cinema infobars: no more dark box behind the current and next programme titles (since 1.8.1)
+- Radio on OpenATV: no more black box over the radio picture; the radio text is now in a slim strip at the bottom (reported by Dervis)
+- Slate sidebar menu: long menu titles are no longer cut (reported by saragusa)
+- Edge submenus: long names fit in the selection card (reported by saragusa)
+- Slate and Edge menus: a selected name that is too long now scrolls
+- Floating style: wider settings and submenu cards, so long titles have more space (reported by mj_84)
+- PurE2: the Swap Manager page is no longer empty (reported by Muaitai)
+- Slate menus and the Classic header: long menu paths are no longer cut (reported by Muaitai)
+- Slate plugin grid: 24 plugins per page instead of 15, less empty space; the selected tile uses the pack colour (suggested by kubus)
+- Slate infobar: no more satellite / tuner line above it (the Signal card and the second infobar already show it) (reported by kamaxx)
+- Slate second infobar: its own Slate look, Now / Next and telemetry cards in one frame, no longer overlapping the infobar, the same spacing everywhere; Obsidian Posters pictures fit in its cards (reported by kamaxx)
+
 ## 1.8.1
 
 **New**

@@ -38,30 +38,6 @@
                      "plugin":  "/usr/lib/enigma2/python/Plugins/Extensions/ObsidianStream"
                  },
                  {
-                     "id":  "posters",
-                     "name":  "Posters",
-                     "package":  "enigma2-plugin-extensions-obsidian-posters",
-                     "version":  "1.1.0",
-                     "minCore":  "1.8.1",
-                     "file":  "enigma2-plugin-extensions-obsidian-posters_all.ipk",
-                     "size":  560774,
-                     "installedKb":  649,
-                     "sha256":  "7f6b3c425f1fd353791d67f68e3385c873431a20d043cc3e1811a9371c3405bf",
-                     "plugin":  "/usr/lib/enigma2/python/Plugins/Extensions/ObsidianPosters"
-                 },
-                 {
-                     "id":  "dock",
-                     "name":  "Dock",
-                     "package":  "enigma2-plugin-extensions-obsidian-dock",
-                     "version":  "1.1.0",
-                     "minCore":  "1.7.2",
-                     "file":  "enigma2-plugin-extensions-obsidian-dock_all.ipk",
-                     "size":  117552,
-                     "installedKb":  185,
-                     "sha256":  "86461a252aa3b5686cc01870f2e62aa6cfd0a2ef379a6ff02da12d1833b340cb",
-                     "plugin":  "/usr/lib/enigma2/python/Plugins/Extensions/ObsidianDock"
-                 },
-                 {
                      "id":  "subtitles",
                      "name":  "Live Subtitles",
                      "package":  "enigma2-plugin-extensions-obsidian-subtitles",
@@ -72,6 +48,42 @@
                      "installedKb":  396,
                      "sha256":  "205cb946135b4b8ea929f7145e4e6a6100e18783e3f0d3f9a9df077c2af966eb",
                      "plugin":  "/usr/lib/enigma2/python/Plugins/Extensions/ObsidianSubtitles"
+                 },
+                 {
+                     "id":  "posters",
+                     "name":  "Posters",
+                     "package":  "enigma2-plugin-extensions-obsidian-posters",
+                     "version":  "1.2.0",
+                     "minCore":  "1.8.1",
+                     "file":  "enigma2-plugin-extensions-obsidian-posters_all.ipk",
+                     "size":  673578,
+                     "installedKb":  769,
+                     "sha256":  "a19f9c69a79061e2fceb9600cbe24d80d94ff7b5b9828ea2c6e710e098e74a99",
+                     "plugin":  "/usr/lib/enigma2/python/Plugins/Extensions/ObsidianPosters"
+                 },
+                 {
+                     "id":  "dock",
+                     "name":  "Dock",
+                     "package":  "enigma2-plugin-extensions-obsidian-dock",
+                     "version":  "1.1.1",
+                     "minCore":  "1.7.2",
+                     "file":  "enigma2-plugin-extensions-obsidian-dock_all.ipk",
+                     "size":  117564,
+                     "installedKb":  185,
+                     "sha256":  "950ead6b1999e2186e8f4eedfd98cac68993ca45adf0f00cb92d609fe2cae0af",
+                     "plugin":  "/usr/lib/enigma2/python/Plugins/Extensions/ObsidianDock"
+                 },
+                 {
+                     "id":  "logos",
+                     "name":  "Plugin logos",
+                     "package":  "enigma2-plugin-skins-obsidian-fhd-pluginlogos",
+                     "version":  "1.0.0",
+                     "minCore":  "1.8.2",
+                     "file":  "enigma2-plugin-skins-obsidian-fhd-pluginlogos_all.ipk",
+                     "size":  640652,
+                     "installedKb":  635,
+                     "sha256":  "281e2c20d7b6ef89c1db09b6238e904e55a6bed14309ebde5a79d988b070f91f",
+                     "plugin":  "/usr/share/enigma2/Obsidian-FHD/pluginlogos"
                  }
              ]
 }
