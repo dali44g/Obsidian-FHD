@@ -2,6 +2,20 @@
 
 All notable changes to Obsidian FHD. To update, run the install command from the README again.
 
+## 1.8.3
+
+**New**
+- Dock in the Flare style: with Flare the Dock is a smoked glass panel with warm light. Same Dock app (1.1.1), no update of the app needed
+- Flare infobar: with a poster, the TMDB rating is shown as five stars in place of the number
+- Flare guide of all channels: the time line look now also on OpenViX, with the programme details above
+- Flare plugin page with the big logos, and the pages to install and remove plugins: now also on OpenViX. OpenPLi keeps its own list, in the Flare colours
+
+**Fixed**
+- Flare channel list on OpenViX, OpenBH and OpenPLi: the up and down keys move through the channels again (reported by hoolman)
+- Flare guide of one channel on the same images: the keys move through the programmes
+- Flare settings pages: the text at the bottom no longer lies over the help text (EPG Import settings on OpenViX)
+- Obsidian Apps: no more crash when a question window is closed by the system instead of by a key
+
 ## 1.8.2
 
 **New**

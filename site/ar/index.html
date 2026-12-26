@@ -275,7 +275,7 @@ footer .langs { border: 0; padding: 0; }
 </div></header>
 <main class="view" id="home">
 <section class="hero" id="top"><div class="wrap"><div>
-<div class="eyebrow">واجهة مجانية لـ enigma2 · الإصدار 1.8.2</div><h1>جهاز الاستقبال، <em>بحُلّة جديدة</em> بدقة Full HD.</h1><p class="lead">واجهة داكنة وعصرية بدقة 1080p لـ OpenATV وOpenPLi وصور enigma2 الأخرى. اختر نمطاً، وأضف تطبيقات Obsidian المجانية، وغيّر المظهر من جهاز التحكم. لا حاجة إلى حاسوب.</p>
+<div class="eyebrow">واجهة مجانية لـ enigma2 · الإصدار 1.8.3</div><h1>جهاز الاستقبال، <em>بحُلّة جديدة</em> بدقة Full HD.</h1><p class="lead">واجهة داكنة وعصرية بدقة 1080p لـ OpenATV وOpenPLi وصور enigma2 الأخرى. اختر نمطاً، وأضف تطبيقات Obsidian المجانية، وغيّر المظهر من جهاز التحكم. لا حاجة إلى حاسوب.</p>
 <div class="cmd"><div class="bar"><span>شغّله على الجهاز (SSH أو Telnet)</span><button class="copy" id="copy1" type="button" data-pre="copy1-pre">نسخ</button></div><pre id="copy1-pre" dir="ltr"><b>wget</b> -qO- https://raw.githubusercontent.com/dali44g/Obsidian-FHD/main/install.sh | sh</pre></div>
 <div class="facts"><span>1920 × 1080</span><span>OpenATV · OpenPLi · PurE2</span><span>العربية والفرنسية</span><span>~540 شاشة</span></div>
 </div><div><div class="tv"><img src="../img/preview_menu.jpg" alt="القائمة الرئيسية لـ Obsidian FHD فوق البث المباشر"></div><div class="tvfoot"></div>
@@ -310,15 +310,13 @@ footer .langs { border: 0; padding: 0; }
 <div class="step"><div class="n">الخطوة 2</div><h3>الصق الأمر</h3><p>يختار المثبّت أحدث إصدار ويتحقق من المساحة الحرة أولاً. أعد تشغيله لاحقاً للتحديث.</p></div>
 <div class="step"><div class="n">الخطوة 3</div><h3>اختر الواجهة</h3><p><span class="key">MENU</span> › Setup › System › User interface › Skin، اختر <b>Obsidian-FHD</b> ثم <span class="key">OK</span>.</p></div>
 </div><div style="max-width:760px"><div class="cmd"><div class="bar"><span>تثبيت أو تحديث</span><button class="copy" id="copy2" type="button" data-pre="copy2-pre">نسخ</button></div><pre id="copy2-pre" dir="ltr"><b>wget</b> -qO- https://raw.githubusercontent.com/dali44g/Obsidian-FHD/main/install.sh | sh</pre></div></div><p class="note">تفضّل الملفات؟ نزّل ملف ‎.ipk من <a href="https://github.com/dali44g/Obsidian-FHD/releases/latest">أحدث إصدار</a>، وانسخه إلى <code>/tmp</code> ثم شغّل <code>opkg install</code>.</p></div></section>
-<section id="news"><div class="wrap"><div class="eyebrow">الجديد</div><h2>الإصدار 1.8.2</h2><div class="news"><ul>
-<li><span class="new">جديد</span>ستايل Flare: زجاج داكن وضوء دافئ للقوائم والإعدادات وقائمة القنوات والدليل والمؤقتات والإضافات وشريط المعلومات</li>
-<li><span class="new">جديد</span>شعارات الإضافات، تطبيق جديد: ‏124 شعاراً عالي الجودة لصفحة الإضافات والقائمة الرئيسية في ستايل Flare</li>
-<li><span class="new">جديد</span>Slate: ‏Crystal Black، لون خامس <em>(Enigma Architect)</em></li>
-<li><span class="new">جديد</span>صفحة تحديث النظام: تبقى القناة ظاهرة في نافذة صغيرة، مع شريط تقدّم <em>(Bella Italia)</em></li>
-<li><span class="new">جديد</span>حجم Lite لشريطي المعلومات Halo و Glass <em>(K00, GamingPulse)</em></li>
-<li><span class="new">جديد</span>Posters 1.2.0: يُحمَّل ملصق البرنامج التالي مسبقاً</li>
-<li><span class="fix">إصلاح</span>شريط Slate: يعرض رمز الجودة SD أو HD أو FHD أو 4K <em>(satdz1259)</em></li>
-<li><span class="fix">إصلاح</span>الراديو على OpenATV: لا مزيد من المربع الأسود فوق صورة الراديو <em>(Dervis)</em></li>
+<section id="news"><div class="wrap"><div class="eyebrow">الجديد</div><h2>الإصدار 1.8.3</h2><div class="news"><ul>
+<li><span class="fix">إصلاح</span>Flare على OpenViX و OpenBH و OpenPLi: عادت الأزرار تتنقل في قائمة القنوات والدليل <em>(hoolman)</em></li>
+<li><span class="new">جديد</span>أصبح لـ Dock مظهر Flare خاص به: زجاج داكن وضوء دافئ</li>
+<li><span class="new">جديد</span>شريط Flare: تقييم الفيلم بخمس نجوم بجانب الملصق</li>
+<li><span class="new">جديد</span>OpenViX: دليل Flare لكل القنوات وصفحة الإضافات مع الشعارات</li>
+<li><span class="fix">إصلاح</span>صفحات إعدادات Flare: لم تعد النصوص متداخلة</li>
+<li><span class="fix">إصلاح</span>Obsidian Apps: لا مزيد من الانهيار عندما يغلق النظام نافذة سؤال</li>
 <li><a href="https://github.com/dali44g/Obsidian-FHD/blob/main/CHANGELOG.md">سجل التغييرات الكامل ›</a></li></ul><div><h3 style="font-size:18px;margin-bottom:14px">تم الاختبار مع</h3><div class="compat">
 <div><span>OpenATV</span><span><span class="ltr">7.6 · 8</span></span></div>
 <div><span>OpenPLi</span><span>الإصدارات الحديثة</span></div>
@@ -329,7 +327,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-posters" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">التطبيقات</a> › Posters</div><h1>Posters</h1><p class="lead">ملصق الفيلم أو المسلسل وتقييمه وملخص قصير، يظهر مع شريط المعلومات. يتبع الملصق البرنامج: للحالي والتالي صورة خاصة بكلٍّ منهما في شريط المعلومات الثاني.</p>
-<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.2.0</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
+<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.2.0</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">تنزيل ‎.ipk</a>
 <a class="btn ghost" href="#posters-install">التثبيت من الجهاز</a></div>
@@ -363,7 +361,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-stream" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">التطبيقات</a> › Stream</div><h1>Stream</h1><p class="lead">يصبح جهازك خادم IPTV لمنزلك: أضفه في TiviMate أو IPTV Smarters (بيانات Xtream Codes) أو الصق رابط M3U في VLC، مع دليل البرامج والشعارات.</p>
-<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.0.0</span> <span class="beta">تجريبي</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
+<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.0.0</span> <span class="beta">تجريبي</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">تنزيل ‎.ipk</a>
 <a class="btn ghost" href="#stream-install">التثبيت من الجهاز</a></div>
@@ -384,7 +382,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-dock" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">التطبيقات</a> › Dock</div><h1>Dock</h1><p class="lead">افتح Dock بضغطة مطوّلة على OK أثناء البث المباشر وانتقل إلى ما تستخدمه أكثر. يتبع نمطك، أو اختر مظهر Glass أو Depth.</p>
-<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.1.1</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
+<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.1.1</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">تنزيل ‎.ipk</a>
 <a class="btn ghost" href="#dock-install">التثبيت من الجهاز</a></div>
@@ -405,7 +403,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-mawaqit" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">التطبيقات</a> › Mawaqit</div><h1>Mawaqit</h1><p class="lead">مواقيت الصلاة لمسجدك من mawaqit.net، مع تذكير قبل الأذان وتنبيهات الإقامة ووضع عرض بملء الشاشة اختياري.</p>
-<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.1.2</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
+<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.1.2</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">تنزيل ‎.ipk</a>
 <a class="btn ghost" href="#mawaqit-install">التثبيت من الجهاز</a></div>
@@ -426,7 +424,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-logos" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">التطبيقات</a> › شعارات الإضافات</div><h1>شعارات الإضافات</h1><p class="lead">شعارات كبيرة وواضحة مكان الأيقونات الصغيرة، في صفحة الإضافات بستايل Flare. والإضافة التي تظهر في القائمة الرئيسية يظهر شعارها هناك أيضاً.</p>
-<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.0.0</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
+<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.0.0</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">تنزيل ‎.ipk</a>
 <a class="btn ghost" href="#logos-install">التثبيت من الجهاز</a></div>
@@ -441,13 +439,13 @@ footer .langs { border: 0; padding: 0; }
 </nav><div class="article">
 <div id="logos-install"><h2>التثبيت</h2><ol><li>ثبّت ستايل <b>Flare</b>: ‏<span class="key">MENU</span> › Obsidian Apps › Styles.</li><li>في Obsidian Apps، اختر <b>شعارات الإضافات</b> وثبّته.</li><li>افتح صفحة الإضافات: ستجد الشعارات. الترتيب غير مهم، يمكنك تثبيت الإضافات أو الشعارات أولاً.</li></ol></div>
 <div id="logos-settings"><h2>الإعدادات</h2><p class="note">تظهر التسميات على الجهاز بلغة القوائم لديك.</p><dl class="settings"><div><dt dir="ltr">Plugin logos</dt><dd>لا شيء لضبطه: تظهر الشعارات فور تثبيت التطبيق. احذفه من Obsidian Apps للعودة إلى الأيقونات العادية.</dd></div></dl></div>
-<div id="logos-trouble"><h2>حل المشكلات</h2><div class="qa"><details open><summary>إضافة بلا شعار</summary><p>ليست كل الإضافات في الحزمة بعد. تحتفظ الإضافة بأيقونتها واسمها. أخبرنا على GitHub أو في المنتدى بما ينقص.</p></details><details><summary>لا أرى أي شعار</summary><p>الشعارات يستخدمها ستايل Flare. اختر Flare للقوائم من Obsidian Apps › Styles. صفحة إضافات Flare مخصّصة لـ OpenATV و PurE2.</p></details></div></div>
+<div id="logos-trouble"><h2>حل المشكلات</h2><div class="qa"><details open><summary>إضافة بلا شعار</summary><p>ليست كل الإضافات في الحزمة بعد. تحتفظ الإضافة بأيقونتها واسمها. أخبرنا على GitHub أو في المنتدى بما ينقص.</p></details><details><summary>لا أرى أي شعار</summary><p>الشعارات يستخدمها ستايل Flare. اختر Flare للقوائم من Obsidian Apps › Styles. صفحة إضافات Flare مع الشعارات مخصّصة لـ OpenATV و PurE2 و OpenViX.</p></details></div></div>
 <div id="logos-changes"><h2>الجديد</h2><div class="changes"><article><h3><span class="ltr">1.0.0</span></h3><ul><li>الإصدار الأول: ‏124 شعاراً</li></ul></article></div></div>
 </div></div></section></main>
 <main class="view" id="app-cast" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">التطبيقات</a> › Cast</div><h1>Cast</h1><p class="lead">أرسل صورة من هاتفك إلى التلفاز: امسح الرمز، واختر صورة، ثم اضغط Send to TV. تبقى الصور داخل منزلك.</p>
-<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.0.2</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
+<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.0.2</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">تنزيل ‎.ipk</a>
 <a class="btn ghost" href="#cast-install">التثبيت من الجهاز</a></div>
@@ -469,7 +467,7 @@ footer .langs { border: 0; padding: 0; }
 <style>#app-subtitles .article { grid-template-columns: minmax(0, 1fr); } #app-subtitles .article > div { min-width: 0; overflow-wrap: anywhere; } #app-subtitles .article ol { grid-template-columns: minmax(0, 1fr); }</style>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">التطبيقات</a> › Live Subtitles</div><h1>Live Subtitles</h1><p class="lead">ترجمة فورية بـ25 لغة على حاسوبك أو عبر Groq، تتكيّف وحدها مع حاسوبك.</p>
-<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.1.0</span> <span class="beta">تجريبي</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
+<div class="release"><div><small>أحدث إصدار</small><b><span class="ltr">1.1.0</span> <span class="beta">تجريبي</span></b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">تنزيل ‎.ipk</a>
 <a class="btn ghost" href="#subtitles-install">التثبيت من الجهاز</a></div>
@@ -502,7 +500,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-weather" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">التطبيقات</a> › الطقس</div><h1>الطقس</h1><p class="lead">طقس اليوم وتوقعات 5 أيام أعلى شريط المعلومات، بنمط الواجهة. جزء من الواجهة ولا يحتاج إلا إضافة OAWeather.</p>
-<div class="release"><div><small>أحدث إصدار</small><b>جزء من الواجهة</b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
+<div class="release"><div><small>أحدث إصدار</small><b>جزء من الواجهة</b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
 <div class="actions">
 <a class="btn ghost" href="#weather-install">التثبيت من الجهاز</a></div>
 <p class="note">يتطلب إضافة OAWeather والإنترنت.</p></div><div>
@@ -522,7 +520,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-clock" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">التطبيقات</a> › ساعة دائمة</div><h1>ساعة دائمة</h1><p class="lead">أبقِ الوقت ظاهراً على الشاشة أثناء المشاهدة، بتصميم Minimal أو Flip أو Stacked. جزء من الواجهة، لا شيء آخر للتثبيت.</p>
-<div class="release"><div><small>أحدث إصدار</small><b>جزء من الواجهة</b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
+<div class="release"><div><small>أحدث إصدار</small><b>جزء من الواجهة</b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
 <div class="actions">
 <a class="btn ghost" href="#clock-install">التثبيت من الجهاز</a></div>
 <p class="note">لا يحتاج إلى أي شيء آخر: لا إنترنت ولا إضافة.</p></div><div>
@@ -542,7 +540,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-bitrate" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">التطبيقات</a> › معدل البت</div><h1>معدل البت</h1><p class="lead">معدل بت الفيديو والصوت للقناة، تحت الساعة أو داخل شريط المعلومات. جزء من الواجهة ولا يحتاج إلا إضافة لمعدل البت.</p>
-<div class="release"><div><small>أحدث إصدار</small><b>جزء من الواجهة</b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
+<div class="release"><div><small>أحدث إصدار</small><b>جزء من الواجهة</b></div><div><small>يتطلب</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>التثبيتات</small><b class="counter">قريباً</b></div></div>
 <div class="actions">
 <a class="btn ghost" href="#bitrate-install">التثبيت من الجهاز</a></div>
 <p class="note">يتطلب BitrateViewer أو إضافة Bitrate في OpenPLi. يعمل على قنوات الأقمار الصناعية والكابل والأرضية.</p></div><div>

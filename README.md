@@ -41,6 +41,13 @@ Captured on a Vu+ Solo2 with OpenATV 8.0.1, over live TV.
 | **Quick menu** | **Plugin browser** |
 | ![Quick menu](docs/screenshots/quick-menu.jpg) | ![Plugin browser](docs/screenshots/plugin-browser.jpg) |
 
+### New in 1.8.3
+
+- **Flare on OpenViX, OpenBH and OpenPLi:** the keys move through the channel list and the guide again.
+- **Flare on OpenViX:** the guide of all channels on a time line, and the plugin page with logos.
+- **Dock:** its own Flare look, smoked glass and warm light.
+- **Flare infobar:** the film rating as five stars, next to the poster.
+
 ### New in 1.8.2
 
 | Main menu (Flare) | Channel list (Flare Mini TV) |

@@ -275,7 +275,7 @@ footer .langs { border: 0; padding: 0; }
 </div></header>
 <main class="view" id="home">
 <section class="hero" id="top"><div class="wrap"><div>
-<div class="eyebrow">Skin gratuit pour enigma2 · version 1.8.2</div><h1>Votre récepteur, <em>réinventé</em> en Full HD.</h1><p class="lead">Un skin 1080p sombre et moderne pour OpenATV, OpenPLi et d'autres images enigma2. Choisissez un style, ajoutez les applications Obsidian gratuites et changez l'apparence avec la télécommande. Aucun PC nécessaire.</p>
+<div class="eyebrow">Skin gratuit pour enigma2 · version 1.8.3</div><h1>Votre récepteur, <em>réinventé</em> en Full HD.</h1><p class="lead">Un skin 1080p sombre et moderne pour OpenATV, OpenPLi et d'autres images enigma2. Choisissez un style, ajoutez les applications Obsidian gratuites et changez l'apparence avec la télécommande. Aucun PC nécessaire.</p>
 <div class="cmd"><div class="bar"><span>À lancer sur le récepteur (SSH ou Telnet)</span><button class="copy" id="copy1" type="button" data-pre="copy1-pre">Copier</button></div><pre id="copy1-pre" dir="ltr"><b>wget</b> -qO- https://raw.githubusercontent.com/dali44g/Obsidian-FHD/main/install.sh | sh</pre></div>
 <div class="facts"><span>1920 × 1080</span><span>OpenATV · OpenPLi · PurE2</span><span>Arabe et français</span><span>~540 écrans</span></div>
 </div><div><div class="tv"><img src="../img/preview_menu.jpg" alt="Menu principal d'Obsidian FHD sur la TV en direct"></div><div class="tvfoot"></div>
@@ -310,15 +310,13 @@ footer .langs { border: 0; padding: 0; }
 <div class="step"><div class="n">ÉTAPE 2</div><h3>Collez la commande</h3><p>L'installateur prend la dernière version et vérifie d'abord l'espace libre. Relancez-le plus tard pour mettre à jour.</p></div>
 <div class="step"><div class="n">ÉTAPE 3</div><h3>Choisissez le skin</h3><p><span class="key">MENU</span> › Setup › System › User interface › Skin, choisissez <b>Obsidian-FHD</b>, puis <span class="key">OK</span>.</p></div>
 </div><div style="max-width:760px"><div class="cmd"><div class="bar"><span>Installer ou mettre à jour</span><button class="copy" id="copy2" type="button" data-pre="copy2-pre">Copier</button></div><pre id="copy2-pre" dir="ltr"><b>wget</b> -qO- https://raw.githubusercontent.com/dali44g/Obsidian-FHD/main/install.sh | sh</pre></div></div><p class="note">Vous préférez les fichiers ? Téléchargez le .ipk de la <a href="https://github.com/dali44g/Obsidian-FHD/releases/latest">dernière version</a>, copiez-le dans <code>/tmp</code> et lancez <code>opkg install</code>.</p></div></section>
-<section id="news"><div class="wrap"><div class="eyebrow">Nouveautés</div><h2>Version 1.8.2</h2><div class="news"><ul>
-<li><span class="new">NOUVEAU</span>Style Flare : verre fumé et lumière chaude pour les menus, réglages, liste des chaînes, guide, minuteries, plugins et infobar</li>
-<li><span class="new">NOUVEAU</span>Logos des plugins, une nouvelle application : 124 logos HQ pour la page des plugins et le menu principal du style Flare</li>
-<li><span class="new">NOUVEAU</span>Slate : Crystal Black, une cinquième couleur <em>(Enigma Architect)</em></li>
-<li><span class="new">NOUVEAU</span>Page de mise à jour : la chaîne reste visible dans une image TV, avec une barre de progression <em>(Bella Italia)</em></li>
-<li><span class="new">NOUVEAU</span>Taille Lite pour les infobars Halo et Glass <em>(K00, GamingPulse)</em></li>
-<li><span class="new">NOUVEAU</span>Posters 1.2.0 : l'affiche du programme suivant est chargée à l'avance</li>
-<li><span class="fix">CORRIGÉ</span>Infobar Slate : le badge de qualité affiche SD, HD, FHD ou 4K <em>(satdz1259)</em></li>
-<li><span class="fix">CORRIGÉ</span>Radio sur OpenATV : plus de cadre noir sur l'image de la radio <em>(Dervis)</em></li>
+<section id="news"><div class="wrap"><div class="eyebrow">Nouveautés</div><h2>Version 1.8.3</h2><div class="news"><ul>
+<li><span class="fix">CORRIGÉ</span>Flare sur OpenViX, OpenBH et OpenPLi : les touches parcourent de nouveau la liste des chaînes et le guide <em>(hoolman)</em></li>
+<li><span class="new">NOUVEAU</span>Le Dock a son propre look Flare : verre fumé et lumière chaude</li>
+<li><span class="new">NOUVEAU</span>Infobar Flare : la note du film en cinq étoiles, à côté de l'affiche</li>
+<li><span class="new">NOUVEAU</span>OpenViX : le guide Flare de toutes les chaînes et la page des plugins avec logos</li>
+<li><span class="fix">CORRIGÉ</span>Pages de réglages Flare : les textes ne se chevauchent plus</li>
+<li><span class="fix">CORRIGÉ</span>Obsidian Apps : plus de plantage quand une question est fermée par le système</li>
 <li><a href="https://github.com/dali44g/Obsidian-FHD/blob/main/CHANGELOG.md">Journal complet ›</a></li></ul><div><h3 style="font-size:18px;margin-bottom:14px">Testé avec</h3><div class="compat">
 <div><span>OpenATV</span><span><span class="ltr">7.6 · 8</span></span></div>
 <div><span>OpenPLi</span><span>versions récentes</span></div>
@@ -329,7 +327,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-posters" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">Applications</a> › Posters</div><h1>Posters</h1><p class="lead">L'affiche d'un film ou d'une série, sa note et un court résumé, affichés avec l'infobar. L'affiche suit le programme : En cours et À suivre ont chacun leur visuel dans la seconde infobar.</p>
-<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.2.0</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
+<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.2.0</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">Télécharger le .ipk</a>
 <a class="btn ghost" href="#posters-install">Installer depuis le récepteur</a></div>
@@ -363,7 +361,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-stream" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">Applications</a> › Stream</div><h1>Stream</h1><p class="lead">Votre récepteur devient un serveur IPTV pour la maison : ajoutez-le dans TiviMate ou IPTV Smarters (identifiants Xtream Codes) ou collez son lien M3U dans VLC, avec le guide TV et les picons.</p>
-<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.0.0</span> <span class="beta">bêta</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
+<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.0.0</span> <span class="beta">bêta</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">Télécharger le .ipk</a>
 <a class="btn ghost" href="#stream-install">Installer depuis le récepteur</a></div>
@@ -384,7 +382,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-dock" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">Applications</a> › Dock</div><h1>Dock</h1><p class="lead">Ouvrez le Dock avec un appui long sur OK pendant la TV et accédez à ce que vous utilisez le plus. Il suit votre style, ou choisissez le look Glass ou Depth.</p>
-<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.1.1</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
+<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.1.1</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">Télécharger le .ipk</a>
 <a class="btn ghost" href="#dock-install">Installer depuis le récepteur</a></div>
@@ -405,7 +403,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-mawaqit" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">Applications</a> › Mawaqit</div><h1>Mawaqit</h1><p class="lead">Les horaires de prière de votre mosquée depuis mawaqit.net, avec rappels avant l'adhan, alertes d'iqama et un mode affichage plein écran facultatif.</p>
-<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.1.2</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
+<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.1.2</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">Télécharger le .ipk</a>
 <a class="btn ghost" href="#mawaqit-install">Installer depuis le récepteur</a></div>
@@ -426,7 +424,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-logos" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">Applications</a> › Logos des plugins</div><h1>Logos des plugins</h1><p class="lead">De grands logos nets à la place des petites icônes, sur la page des plugins du style Flare. Un plugin qui s'ajoute au menu principal y affiche aussi son logo.</p>
-<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.0.0</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
+<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.0.0</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">Télécharger le .ipk</a>
 <a class="btn ghost" href="#logos-install">Installer depuis le récepteur</a></div>
@@ -441,13 +439,13 @@ footer .langs { border: 0; padding: 0; }
 </nav><div class="article">
 <div id="logos-install"><h2>Installation</h2><ol><li>Installez le style <b>Flare</b> : <span class="key">MENU</span> › Obsidian Apps › Styles.</li><li>Dans Obsidian Apps, choisissez <b>Logos des plugins</b> et installez-la.</li><li>Ouvrez la page des plugins : les logos sont là. L'ordre n'a pas d'importance, vous pouvez aussi installer les plugins ou les logos d'abord.</li></ol></div>
 <div id="logos-settings"><h2>Réglages</h2><p class="note">Les libellés s'affichent sur le récepteur dans la langue de vos menus.</p><dl class="settings"><div><dt dir="ltr">Plugin logos</dt><dd>Rien à régler : les logos s'affichent dès que l'application est installée. Supprimez-la depuis Obsidian Apps pour retrouver les icônes normales.</dd></div></dl></div>
-<div id="logos-trouble"><h2>Dépannage</h2><div class="qa"><details open><summary>Un plugin n'a pas de logo</summary><p>Tous les plugins ne sont pas encore dans le pack. Il garde son icône et son nom. Dites-nous sur GitHub ou sur le forum lequel manque.</p></details><details><summary>Je ne vois aucun logo</summary><p>Les logos sont utilisés par le style Flare. Choisissez Flare pour les menus dans Obsidian Apps › Styles. La page des plugins Flare est pour OpenATV et PurE2.</p></details></div></div>
+<div id="logos-trouble"><h2>Dépannage</h2><div class="qa"><details open><summary>Un plugin n'a pas de logo</summary><p>Tous les plugins ne sont pas encore dans le pack. Il garde son icône et son nom. Dites-nous sur GitHub ou sur le forum lequel manque.</p></details><details><summary>Je ne vois aucun logo</summary><p>Les logos sont utilisés par le style Flare. Choisissez Flare pour les menus dans Obsidian Apps › Styles. La page des plugins Flare avec logos est pour OpenATV, PurE2 et OpenViX.</p></details></div></div>
 <div id="logos-changes"><h2>Nouveautés</h2><div class="changes"><article><h3><span class="ltr">1.0.0</span></h3><ul><li>Première version : 124 logos</li></ul></article></div></div>
 </div></div></section></main>
 <main class="view" id="app-cast" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">Applications</a> › Cast</div><h1>Cast</h1><p class="lead">Envoyez une photo de votre téléphone à la TV : scannez le code, choisissez une photo et appuyez sur « Send to TV ». Les photos restent chez vous.</p>
-<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.0.2</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
+<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.0.2</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">Télécharger le .ipk</a>
 <a class="btn ghost" href="#cast-install">Installer depuis le récepteur</a></div>
@@ -469,7 +467,7 @@ footer .langs { border: 0; padding: 0; }
 <style>#app-subtitles .article { grid-template-columns: minmax(0, 1fr); } #app-subtitles .article > div { min-width: 0; overflow-wrap: anywhere; } #app-subtitles .article ol { grid-template-columns: minmax(0, 1fr); }</style>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">Applications</a> › Live Subtitles</div><h1>Live Subtitles</h1><p class="lead">Sous-titres et traduction en 25 langues, sur votre PC ou avec Groq. S’adapte seul à votre PC.</p>
-<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.1.0</span> <span class="beta">bêta</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
+<div class="release"><div><small>Dernière version</small><b><span class="ltr">1.1.0</span> <span class="beta">bêta</span></b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
 <div class="actions">
 <a class="btn primary" href="https://github.com/dali44g/Obsidian-FHD/releases/latest">Télécharger le .ipk</a>
 <a class="btn ghost" href="#subtitles-install">Installer depuis le récepteur</a></div>
@@ -502,7 +500,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-weather" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">Applications</a> › Météo</div><h1>Météo</h1><p class="lead">La météo du jour et les prévisions sur 5 jours en haut de l'infobar, au style du skin. Incluse dans le skin, elle ne nécessite que le plugin OAWeather.</p>
-<div class="release"><div><small>Dernière version</small><b>inclus dans le skin</b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
+<div class="release"><div><small>Dernière version</small><b>inclus dans le skin</b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
 <div class="actions">
 <a class="btn ghost" href="#weather-install">Installer depuis le récepteur</a></div>
 <p class="note">Nécessite le plugin OAWeather et internet.</p></div><div>
@@ -522,7 +520,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-clock" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">Applications</a> › Horloge permanente</div><h1>Horloge permanente</h1><p class="lead">Gardez l'heure à l'écran pendant la TV, en style Minimal, Flip ou Stacked. Incluse dans le skin, rien d'autre à installer.</p>
-<div class="release"><div><small>Dernière version</small><b>inclus dans le skin</b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
+<div class="release"><div><small>Dernière version</small><b>inclus dans le skin</b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
 <div class="actions">
 <a class="btn ghost" href="#clock-install">Installer depuis le récepteur</a></div>
 <p class="note">Ne nécessite rien d'autre : ni internet, ni plugin.</p></div><div>
@@ -542,7 +540,7 @@ footer .langs { border: 0; padding: 0; }
 <main class="view" id="app-bitrate" hidden>
 <section class="apphead"><div class="wrap"><div>
 <div class="crumbs"><a href="#apps-list">Applications</a> › Débit</div><h1>Débit</h1><p class="lead">Le débit vidéo et audio de la chaîne, sous l'horloge ou dans l'infobar. Inclus dans le skin, il ne nécessite qu'un plugin de débit.</p>
-<div class="release"><div><small>Dernière version</small><b>inclus dans le skin</b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.2+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
+<div class="release"><div><small>Dernière version</small><b>inclus dans le skin</b></div><div><small>Nécessite</small><b><span class="ltr">Obsidian FHD 1.8.3+</span></b></div><div><small>Installations</small><b class="counter">bientôt</b></div></div>
 <div class="actions">
 <a class="btn ghost" href="#bitrate-install">Installer depuis le récepteur</a></div>
 <p class="note">Nécessite BitrateViewer, ou le plugin Bitrate d'OpenPLi. Fonctionne sur les chaînes satellite, câble et TNT.</p></div><div>
